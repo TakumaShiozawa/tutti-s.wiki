@@ -1,5 +1,6 @@
 
 ## プログラムの説明
+* フォームで作成
 * アドレスとポート番号の変更を実行画面で変更可能
 * チャット機能の追加
 * 改行、スクロールが出来るように
@@ -14,6 +15,8 @@
 <div Align="center">
 Server側の画面　　　　　　　　　　　　　　　　　　Client側の画面
 </div>
+
+[参考文献] (http://dobon.net/vb/dotnet/internet/tcpclientserver.html)
 
 
 
