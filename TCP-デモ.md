@@ -17,6 +17,7 @@ Server側の画面　　　　　　　　　　　　　　　　　　Client�
 </div>
 
 [参考文献] (http://dobon.net/vb/dotnet/internet/tcpclientserver.html)
+ここを参考にコンソールからフォームに変更、作り直し上の機能を付け加えました。
 
 
 
