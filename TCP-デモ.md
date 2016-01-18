@@ -9,8 +9,10 @@
 参考画像
 <div Align="center">
 <img src="https://github.com/TakumaShiozawa/tutti-s/wiki/Images/Server側.png" width="200">
+<img src="https://github.com/TakumaShiozawa/tutti-s/wiki/Images/Client側.png" width="200">
 </div>
 <div Align="center">
+
 <div Align="center">
 <img src="https://github.com/TakumaShiozawa/tutti-s/wiki/Images/Client側.png" width="200">
 </div>
