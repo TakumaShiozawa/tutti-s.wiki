@@ -12,7 +12,7 @@
 <img src="https://github.com/TakumaShiozawa/tutti-s/wiki/Images/Client側.png" width="300">
 </div>
 <div Align="center">
-Server側の画面　　　　　　Client側の画面
+Server側の画面　　　　　　　　　　　　　　　　Client側の画面
 </div>
 
 
