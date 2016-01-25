@@ -22,4 +22,4 @@
 
 [デジタルサイネージ企画案] (https://github.com/TakumaShiozawa/tutti-s/wiki/%E4%BC%81%E7%94%BB%E6%A1%88)
 
-[デジタルサイネージ]()
+[デジタルサイネージ](https://github.com/TakumaShiozawa/tutti-s/wiki/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%B5%E3%82%A4%E3%83%8D%E3%83%BC%E3%82%B8)
