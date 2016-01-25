@@ -26,4 +26,7 @@
 [デジタルサイネージ企画案] (https://github.com/TakumaShiozawa/tutti-s/wiki/%E4%BC%81%E7%94%BB%E6%A1%88)
 
 ## デジタルサイネージ
+* 人が来た方向で画像が切り替わるようにプログラムを変更　完了
+* 地図の作成（現在地、スクリーンの位置、向いてる方向などを示したもの）完了
+
 [デジタルサイネージ](https://github.com/TakumaShiozawa/tutti-s/wiki/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%B5%E3%82%A4%E3%83%8D%E3%83%BC%E3%82%B8)
