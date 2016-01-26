@@ -1,7 +1,7 @@
 ## チームA「ツッチーズ」
 
 ### メンバー
-* 1323001 [竹澤　晃](https://github.com/TakezawaAkira)
+* 1323001 竹澤　晃
 * 1323005 [土谷　友樹](https://github.com/tutti311)(Wiki担当)
 * 1323009 [塩澤　拓麻](https://github.com/TakumaShiozawa)
 * 1323025 鈴木　春樹
@@ -22,6 +22,8 @@
 パワーポイントの完成、食堂のお勧めメニュー等の説明を載せた画像の作成。
 
 1/25  プログラムの完成(人が来た方向に切り替わるを追加したもの)、地図の完成
+
+1/26  β２完成
 
 [デジタルサイネージ企画案] (https://github.com/TakumaShiozawa/tutti-s/wiki/%E4%BC%81%E7%94%BB%E6%A1%88)
 
