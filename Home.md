@@ -33,4 +33,4 @@
 
 [デジタルサイネージ](https://github.com/TakumaShiozawa/tutti-s/wiki/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%B5%E3%82%A4%E3%83%8D%E3%83%BC%E3%82%B8)
 
-#最終更新日　　2016/01/26
+*最終更新日　　2016/01/26
