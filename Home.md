@@ -1,7 +1,7 @@
 ## チームA「ツッチーズ」
 
 ### メンバー
-* 1323001 竹澤　晃
+* 1323001 [竹澤　晃](https://github.com/TakezawaAkira)
 * 1323005 [土谷　友樹](https://github.com/tutti311)(Wiki担当)
 * 1323009 [塩澤　拓麻](https://github.com/TakumaShiozawa)
 * 1323025 鈴木　春樹
